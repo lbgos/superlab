@@ -1,0 +1,77 @@
+{
+  "1": {
+    "local": {
+      "name": "demo-web",
+      "vmid": 100,
+      "status": "running",
+      "type": "lxc",
+      "pid": 1001,
+      "uptime": 5
+    },
+    "cluster": {
+      "name": "demo-web",
+      "node": "hvx3",
+      "vmid": 100,
+      "status": "running",
+      "type": "lxc",
+      "uptime": 2,
+      "template": 0
+    }
+  },
+  "3": {
+    "local": {
+      "name": "demo-web",
+      "vmid": 100,
+      "status": "running",
+      "type": "lxc",
+      "pid": 1002,
+      "uptime": 5
+    },
+    "cluster": {
+      "name": "demo-web",
+      "node": "hvx3",
+      "vmid": 100,
+      "status": "running",
+      "type": "lxc",
+      "uptime": 3,
+      "template": 0
+    }
+  },
+  "4": {
+    "local": {
+      "name": "demo-web",
+      "vmid": 100,
+      "status": "stopped",
+      "type": "lxc",
+      "uptime": 0
+    },
+    "cluster": {
+      "name": "demo-web",
+      "node": "hvx3",
+      "vmid": 100,
+      "status": "running",
+      "type": "lxc",
+      "uptime": 4,
+      "template": 0
+    }
+  },
+  "8": {
+    "local": {
+      "name": "demo-web",
+      "vmid": 100,
+      "status": "running",
+      "type": "lxc",
+      "pid": 1004,
+      "uptime": 5
+    },
+    "cluster": {
+      "name": "demo-web",
+      "node": "hvx3",
+      "vmid": 100,
+      "status": "stopped",
+      "type": "lxc",
+      "uptime": 0,
+      "template": 0
+    }
+  }
+}

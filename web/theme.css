@@ -1,0 +1,108 @@
+/* Appearance tokens. theme.js sets data-mode, data-theme, data-canvas, data-accent and
+   data-font on <html> before first paint. A palette also scopes to any element with
+   data-theme, which paints the previews in Settings. */
+:root { color-scheme: dark; }
+:root[data-mode='system'] { color-scheme: light dark; }
+:root[data-mode='light'] { color-scheme: light; }
+
+:root, [data-theme='obsidian'] {
+  --base: light-dark(#ffffff, #0d0f12);
+  --rail: light-dark(#eff3f5, #14171b);
+  --ink: light-dark(#18222e, #f2f4f7);
+  --tint: light-dark(#00755b, #68ebc1);
+  --second: light-dark(#4952af, #a4b0ff);
+  --third: light-dark(#9b461b, #ffb078);
+}
+[data-theme='dusk'] {
+  --base: light-dark(#fcfbff, #19181f);
+  --rail: light-dark(#ece6f5, #262130);
+  --ink: light-dark(#281e46, #f2eff7);
+  --tint: light-dark(#7043aa, #c4a8fb);
+  --second: light-dark(#005e92, #81ceff);
+  --third: light-dark(#992854, #f79aba);
+}
+[data-theme='marine'] {
+  --base: light-dark(#f9fcff, #111b23);
+  --rail: light-dark(#dfeef9, #1b2c39);
+  --ink: light-dark(#102c49, #e6f4ff);
+  --tint: light-dark(#196192, #8ccff7);
+  --second: light-dark(#00645a, #6bdfcb);
+  --third: light-dark(#6841a4, #c9adff);
+}
+[data-theme='pine'] {
+  --base: light-dark(#fbfffc, #131d1a);
+  --rail: light-dark(#e0f0e8, #1d302a);
+  --ink: light-dark(#152b23, #ecf6e7);
+  --tint: light-dark(#266548, #9ad6b4);
+  --second: light-dark(#006466, #70ddd5);
+  --third: light-dark(#93491b, #ffb782);
+}
+[data-theme='rose'] {
+  --base: light-dark(#fff8fa, #1e141b);
+  --rail: light-dark(#f6e3eb, #2b1c27);
+  --ink: light-dark(#351c31, #ffeef6);
+  --tint: light-dark(#a21459, #ff99c9);
+  --second: light-dark(#5b459e, #c0adff);
+  --third: light-dark(#8a4a14, #ffbd84);
+}
+[data-theme='ember'] {
+  --base: light-dark(#fffaf2, #1f1713);
+  --rail: light-dark(#f5e5d1, #2d211b);
+  --ink: light-dark(#392219, #fff1df);
+  --tint: light-dark(#9e380e, #ffab70);
+  --second: light-dark(#775400, #f1d076);
+  --third: light-dark(#00665e, #83d9c6);
+}
+
+:root[data-canvas='neutral'] { --base: light-dark(#ffffff, #121212); --rail: light-dark(#f2f2f2, #1a1a1a); --ink: light-dark(#1f1f1f, #f1f1f1); }
+:root[data-canvas='pure'] { --base: light-dark(#ffffff, #000000); --rail: light-dark(#f4f4f4, #0c0c0c); --ink: light-dark(#000000, #ffffff); }
+:root[data-accent='mint'] { --override: light-dark(#00755b, #68ebc1); }
+:root[data-accent='blue'] { --override: light-dark(#0057ae, #83c9ff); }
+:root[data-accent='violet'] { --override: light-dark(#5d37b8, #c0aaff); }
+:root[data-accent='pink'] { --override: light-dark(#a21459, #ff99c9); }
+:root[data-accent='orange'] { --override: light-dark(#a23a0e, #ffab70); }
+:root[data-accent='gold'] { --override: light-dark(#745301, #f9d567); }
+
+:root {
+  --sans: Inter, system-ui, sans-serif;
+  --mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+}
+:root[data-font='system'] { --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+
+:root {
+  --bg: var(--base);
+  --text: var(--ink);
+  --top: color-mix(in srgb, var(--rail) 48%, var(--base));
+  --accent: var(--override, var(--tint));
+  --on-accent: light-dark(#ffffff, color-mix(in srgb, var(--accent) 16%, #000));
+  --sub: light-dark(color-mix(in srgb, var(--text) 80%, var(--bg)), color-mix(in srgb, var(--text) 73%, var(--bg)));
+  --dim: light-dark(color-mix(in srgb, var(--text) 68%, var(--bg)), color-mix(in srgb, var(--text) 60%, var(--bg)));
+  --muted: var(--dim);
+  --faint: color-mix(in srgb, var(--text) 42%, var(--bg));
+  --line: color-mix(in srgb, var(--text) 11%, var(--bg));
+  --line-2: color-mix(in srgb, var(--text) 19%, var(--bg));
+  --faded: color-mix(in srgb, var(--text) 17%, transparent);
+  --soft: color-mix(in srgb, var(--text) 4.5%, transparent);
+  --hover: color-mix(in srgb, var(--text) 7%, transparent);
+  --selected: color-mix(in srgb, var(--text) 12%, var(--bg));
+  --active: color-mix(in srgb, var(--accent) 12%, transparent);
+  --accent-bg: color-mix(in srgb, var(--accent) 9%, var(--bg));
+  --sheet: color-mix(in srgb, var(--text) 3.5%, var(--bg));
+  --raise: light-dark(var(--base), color-mix(in srgb, var(--text) 6%, var(--bg)));
+  --pop: light-dark(var(--base), color-mix(in srgb, var(--text) 7%, var(--bg)));
+  --field: light-dark(var(--base), color-mix(in srgb, var(--text) 2%, var(--bg)));
+  --ok: light-dark(#00684d, #67e9bc);
+  --warn: light-dark(#8a4800, #ffb566);
+  --amber: var(--warn);
+  --crit: light-dark(#b0283a, #fc929a);
+  --info: light-dark(#275eae, #90b9fc);
+  --off: color-mix(in srgb, var(--text) 45%, var(--bg));
+  --shadow: light-dark(#18202d26, #0009);
+  --backdrop: light-dark(#10172247, #03050899);
+  --series-1: var(--tint);
+  --series-2: var(--second);
+  --series-3: var(--third);
+  --series-4: light-dark(#a22b65, #f59ace);
+  --series-5: light-dark(#05657e, #7bd8eb);
+  --series-6: light-dark(#766000, #e2d471);
+}

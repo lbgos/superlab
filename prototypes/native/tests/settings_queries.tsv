@@ -1,0 +1,67 @@
+colour scheme	theme
+make it dark	mode
+switch to light	mode
+follow my system theme	mode
+highlight colour	accent
+button color	accent
+oled black	background
+true black	background
+flat background	background
+change the typeface	font
+system font	font
+text is too small	zoom
+increase zoom	zoom
+make everything bigger	zoom
+ui scale	zoom
+collapse the sidebar	sidebar
+icons only sidebar	sidebar
+narrow rail	sidebar
+hide tabs	tabs
+browser tab strip	tabs
+default search	engine
+duck duck go	engine
+search provider	engine
+degoog url	degoog
+home assistant sensors	highlights
+rename a machine	machines
+change guest icon	machines
+host names	machines
+start page	startup
+open on last page	startup
+reopen where i left off	startup
+how often to refresh	refresh
+auto refresh fleet	refresh
+stop refreshing	refresh
+polling interval	refresh
+offline mode	cache
+faster launch	cache
+wipe local data	clear
+clear snapshot	clear
+reset cache	clear
+change server	hub
+connect to another hub	hub
+hub url	hub
+speak to type	dictation
+mic	dictation
+transcription server	speech
+whisper endpoint	speech
+voice control	commands
+spoken commands	commands
+ask the model	ask
+ctrl i	ask
+t3 url	address
+code server address	address
+keep code loaded	warm
+preload t3	warm
+why is code using so much ram	warm
+features	mods
+turn on bots	mods
+enable maintenance	mods
+disable browser	mods
+check for updates	updates
+stop auto updating	updates
+go back to the previous version	version
+undo the last update	version
+bluetooth	-
+printer	-
+two factor	-

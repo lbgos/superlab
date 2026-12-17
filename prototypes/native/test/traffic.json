@@ -1,0 +1,9 @@
+[
+  {"uptime":600, "netin":0, "netout":0, "traffic":{"rx_bytes_s":null,"tx_bytes_s":null}},
+  {"uptime":660, "netin":0, "netout":0, "traffic":{"rx_bytes_s":0,"tx_bytes_s":0}},
+  {"uptime":720, "netin":61440, "netout":0, "traffic":{"rx_bytes_s":1024,"tx_bytes_s":0}},
+  {"uptime":780, "netin":6291517440, "netout":0, "traffic":{"rx_bytes_s":104857600,"tx_bytes_s":0}},
+  {"uptime":840, "netin":6291517440, "netout":6291456000, "traffic":{"rx_bytes_s":0,"tx_bytes_s":104857600}},
+  {"uptime":900, "netin":1, "netout":1, "traffic":{"rx_bytes_s":null,"tx_bytes_s":null}},
+  {"uptime":1020,"netin":501, "netout":750, "traffic":{"rx_bytes_s":null,"tx_bytes_s":null}}
+]

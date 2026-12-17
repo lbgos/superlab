@@ -1,0 +1,55 @@
+# Build outputs
+/target/
+**/target/
+dist/
+build/
+out/
+*.o
+*.a
+*.so
+*.rlib
+*.wasm
+
+# Dependencies and caches
+node_modules/
+.cache/
+.turbo/
+.vite/
+.parcel-cache/
+.svelte-kit/
+.next/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# Local data
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+
+# Scratch
+scratch/
+tmp/
+*.tmp
+*.swp
+*~
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store

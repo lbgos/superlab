@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 104">
+  <defs>
+    <linearGradient id="lid" x1="0" y1="0" x2="0.3" y2="1"><stop stop-color="#a9b7c7"/><stop offset="1" stop-color="#556377"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.3" y2="1"><stop stop-color="#293547"/><stop offset="1" stop-color="#0b1017"/></linearGradient>
+  </defs>
+  <path fill="#394553" stroke="#68768a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M 4 75 L 39 58 L 111 78 V 82 L 78 98 Q 76 99 73 98 L 6 79 Q 4 78 4 75 Z"/>
+  <g transform="matrix(1 .28 -1 .48 39 58)">
+    <path fill="url(#lid)" stroke="#bac6d1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M 0 0 H 72 V 32 Q 72 35 69 35 H 3 Q 0 35 0 32 Z"/>
+    <path fill="#19202a" d="M 5 3 H 67 V 23 H 5 Z"/>
+    <path fill="none" stroke="#566274" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M 6 8 H 66 M 6 13 H 66 M 6 18 H 66"/>
+    <path fill="none" stroke="#566274" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M 14 4 V 22 M 23 4 V 22 M 32 4 V 22 M 41 4 V 22 M 50 4 V 22 M 59 4 V 22"/>
+    <path fill="#546172" d="M 25 25 H 47 V 33 H 25 Z"/>
+  </g>
+  <g transform="matrix(1 .28 .15 1 39 58)">
+    <path fill="#121922" stroke="#8996a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 0 0 V -49 Q 0 -52 3 -52 H 69 Q 72 -52 72 -49 V 0 Z"/>
+    <path fill="currentColor" d="M 4 -48 H 68 V -5 H 4 Z"/>
+    <path opacity="0.86" fill="url(#glass)" d="M 4 -48 H 68 V -5 H 4 Z"/>
+    <path fill="#ffffff" opacity="0.05" d="M 4 -48 H 40 L 16 -5 H 4 Z"/>
+    <path fill="none" stroke="#8d9bad" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M 25 -2 H 47"/>
+  </g>
+</svg>

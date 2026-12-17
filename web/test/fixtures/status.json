@@ -1,0 +1,40 @@
+{
+  "generated_at": 1765620000,
+  "collector": { "interval_secs": 30, "host_timeout_secs": 20, "last_round": { "started_at": 1765619990, "duration_ms": 1200 } },
+  "hosts": [
+    { "id": "pve-a", "kind": "proxmox", "transport": "ssh", "stale": false, "ok_at": 1765619990, "attempt_at": 1765619990, "error": null,
+      "report": { "collected_at": 1765619990, "duration_ms": 1100, "uptime_secs": 1830000,
+        "cpu": { "cores": 16, "busy_pct": 31.5, "iowait_pct": 0.4, "steal_pct": 0 },
+        "memory": { "total_bytes": 68719476736, "available_bytes": 26843545600, "used_bytes": 41875931136, "swap_total_bytes": 0, "swap_used_bytes": 0 },
+        "load": { "one": 2.1, "five": 1.8, "fifteen": 1.6, "runnable": 3, "tasks": 900 },
+        "pressure": { "cpu": { "some_avg10": 1.2, "some_avg60": 1.0, "full_avg10": null, "full_avg60": null }, "memory": null, "io": null },
+        "errors": [{ "section": "pve_unprotected", "message": "exit 1" }], "guests": 2, "storage": 1 } },
+    { "id": "box-b", "kind": "linux", "transport": "local", "stale": true, "ok_at": 1765610000, "attempt_at": 1765619990, "error": "ssh connection failed",
+      "report": { "collected_at": 1765610000, "duration_ms": 900, "uptime_secs": null, "cpu": null, "memory": null, "load": null, "pressure": null, "errors": [], "guests": 0, "storage": 1 } },
+    { "id": "box-c", "kind": "linux", "transport": "ssh", "stale": true, "ok_at": null, "attempt_at": null, "error": null, "report": null }
+  ],
+  "guests": [
+    { "host": "pve-a", "stale": false, "id": "pve-a/101", "vmid": 101, "kind": "container", "name": "gateway", "node": "pve-a", "status": "running", "template": false, "cpu_pct": 4, "cpus": 2, "mem_used_bytes": 268435456, "mem_total_bytes": 1073741824, "disk_used_bytes": 1073741824, "disk_total_bytes": 8589934592, "uptime_secs": 1820000 },
+    { "host": "pve-a", "stale": false, "id": "pve-a/110", "vmid": 110, "kind": "vm", "name": null, "node": "pve-a", "status": "stopped", "template": false, "cpu_pct": null, "cpus": 4, "mem_used_bytes": null, "mem_total_bytes": 8589934592, "disk_used_bytes": null, "disk_total_bytes": 107374182400, "uptime_secs": null }
+  ],
+  "storage": [
+    { "host": "pve-a", "stale": false, "name": "local-zfs", "kind": "zfspool", "status": "available", "shared": false, "total_bytes": 1000000000000, "used_bytes": 250000000000, "available_bytes": 750000000000 },
+    { "host": "box-b", "stale": true, "name": "/", "kind": "ext4", "status": "unknown", "shared": false, "total_bytes": null, "used_bytes": null, "available_bytes": null }
+  ],
+  "jobs": [],
+  "agents": { "stale": false, "data": [{ "pid": 4242, "ppid": 1, "name": "claude", "uid": 1000, "state": "S", "cpu_secs": 12.5, "rss_kb": 204800, "age_secs": 3600 }], "ok_at": 1765619990, "attempt_at": 1765619990, "error": null },
+  "heartbeats": [{ "kind": "inference", "id": "llm-1", "state": "ok", "model": "local-model", "metrics": { "tok_s": 41.5 }, "at": 1765619900 }],
+  "usage": { "stale": true, "data": null, "ok_at": null, "attempt_at": 1765619990, "error": "clickhouse unreachable" },
+  "gpus": { "stale": false, "data": [{ "id": "nvidia:0", "name": "GPU 0", "util_pct": 0, "mem_used_mb": 512, "mem_total_mb": 24576, "temp_c": 40, "power_w": null }], "ok_at": 1765619990, "attempt_at": 1765619990, "error": null },
+  "backups": {
+    "hosts": [
+      { "host": "pve-a", "stale": false, "tasks_seen": 12, "ok": 10, "warnings": 1, "failed": 1, "running": 0, "last_success_at": 1765590000, "last_failure": { "at": 1765600000, "vmid": 110, "status": "job errors" }, "not_in_native_job_vmids": null }
+    ],
+    "heartbeats": [{ "kind": "backup", "id": "notes-offsite", "state": "ok", "model": null, "metrics": {}, "at": 1765580000 }]
+  },
+  "alerts": [
+    { "severity": "critical", "kind": "host", "subject": "box-b", "message": "unreachable: ssh connection failed; showing data from 9990s ago" },
+    { "severity": "warn", "kind": "source", "subject": "usage", "message": "clickhouse unreachable" }
+  ],
+  "proposals": { "pending": 1, "recent": [{ "id": 7, "kind": "job", "payload": { "name": "test", "args": { "repo": "web" } }, "status": "pending", "submitter": "agent-1", "created": 1765619000, "reviewer": null, "review_note": null, "reviewed": null }] }
+}

@@ -1,0 +1,89 @@
+/* Global search palette (js/search.js) */
+dialog.palette {
+  font-variant-numeric: proportional-nums;
+  width: min(600px, calc(100vw - 24px));
+  max-width: none;
+  max-height: min(640px, calc(100dvh - 20vh));
+  margin: 12vh auto auto;
+  padding: 0;
+  flex-direction: column;
+  overflow: hidden;
+  color: var(--text);
+  background: var(--pop);
+  border: 1px solid var(--line-2);
+  border-radius: 11px;
+  box-shadow: 0 20px 100px var(--shadow);
+}
+dialog.palette[open] { display: flex; }
+dialog.palette::backdrop { background: var(--backdrop); }
+
+.palette button {
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  font-weight: 500;
+}
+.palette button:hover:not(:disabled) { background: none; color: var(--text); }
+
+.px-field { display: flex; align-items: center; gap: 11px; flex: none; height: 54px; padding: 0 10px 0 16px; border-bottom: 1px solid var(--line); color: var(--muted); }
+.palette .px-input { flex: 1; height: 100%; padding: 0; border: 0; background: none; color: var(--text); font-size: 16px; outline: none; }
+.palette .px-input:focus { border: 0; }
+.palette .px-close { display: grid; place-items: center; width: 34px; height: 34px; color: var(--dim); }
+
+.px-kinds { display: flex; gap: 2px; flex: none; padding: 6px 10px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line); }
+.px-kinds::-webkit-scrollbar { display: none; }
+.palette .px-kinds button { flex: none; height: 26px; padding: 0 9px; font-size: 12.5px; color: var(--dim); }
+.palette .px-kinds button[aria-pressed='true'] { background: var(--accent-bg); color: var(--accent); }
+.palette .px-kinds button:disabled { opacity: 0.4; }
+.px-kinds .n { margin-left: 6px; color: var(--faint); }
+.px-kinds [aria-pressed='true'] .n { color: inherit; opacity: 0.7; }
+
+.px-list { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 2px 6px 8px; }
+.px-head { display: flex; align-items: baseline; justify-content: space-between; padding: 10px 8px 4px; color: var(--muted); font-size: 12px; font-weight: 550; }
+.palette .px-more { font-size: 12px; color: var(--muted); }
+
+.px-opt {
+  display: grid;
+  grid-template-columns: 17px minmax(0, max-content) minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 11px;
+  min-height: 38px;
+  padding: 0 9px;
+  border-radius: 7px;
+  color: var(--sub);
+  cursor: pointer;
+}
+.px-opt.two { padding-top: 6px; padding-bottom: 6px; row-gap: 1px; }
+.px-opt[aria-selected='true'] { background: var(--selected); color: var(--text); }
+.px-opt svg { color: var(--muted); }
+.px-opt[aria-selected='true'] svg { color: var(--accent); }
+.px-opt.warn svg { color: var(--amber); }
+.px-opt.crit svg { color: var(--crit); }
+.px-label, .px-detail, .px-sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.px-label { font-size: 14px; }
+.px-detail { color: var(--muted); font-size: 12.5px; }
+.px-tag { color: var(--faint); font-size: 12px; letter-spacing: 0; white-space: nowrap; }
+.px-sub { grid-column: 2 / -1; color: var(--faint); font-size: 12px; }
+.px-opt mark { background: none; color: var(--accent); font-weight: 600; }
+.px-opt .px-tag mark, .px-opt .px-detail mark, .px-opt .px-sub mark { font-weight: 500; }
+
+.px-empty { padding: 22px 10px; color: var(--muted); font-size: 14px; }
+.px-status { flex: none; padding: 8px 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.px-status .bad { color: var(--amber); }
+.px-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; }
+
+@media (max-width: 640px) {
+  dialog.palette { width: calc(100vw - 16px); max-height: calc(100dvh - 16px); margin-top: 8px; }
+  .px-opt { grid-template-columns: 17px minmax(0, 1fr) auto; min-height: 46px; padding-top: 5px; padding-bottom: 5px; row-gap: 1px; }
+  .px-opt svg { grid-row: span 2; }
+  .px-detail { grid-column: 2; grid-row: 2; }
+  .px-tag { grid-column: 3; grid-row: 1; }
+  .px-sub { grid-column: 2 / -1; grid-row: 3; }
+}
+
+/* Row a search hit links to (js/target.js) */
+.link-hit, .grid > .row.link-hit:hover { background: var(--accent-bg); box-shadow: inset 2px 0 var(--accent); }
+.link-hit:focus-visible { outline-offset: -2px; }
